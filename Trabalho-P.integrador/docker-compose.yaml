@@ -1,0 +1,16 @@
+services:
+  conecta:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+      DATA_DIR: /data
+      PUBLIC_URL: ${PUBLIC_URL:-http://localhost:3000}
+      SMTP_URL: ${SMTP_URL:-}
+    volumes:
+      - dados:/data
+    restart: unless-stopped
+
+volumes:
+  dados:

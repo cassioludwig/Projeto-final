@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Criar conta | Conecta+</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="css/base.css" rel="stylesheet">
+    <link href="css/components.css" rel="stylesheet">
+    <link href="css/responsive.css" rel="stylesheet">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container py-2"><a class="brand" href="index.html"><span class="brand-mark">+</span>Conecta+</a>
+        </div>
+    </nav>
+    <main class="app-shell d-flex align-items-center">
+        <div class="container py-5">
+            <div class="row justify-content-center">
+                <div class="col-md-7 col-lg-5">
+                    <div class="mb-4">
+                        <p class="eyebrow">Seu primeiro passo</p>
+                        <h1>Começar agora</h1>
+                        <p class="text-muted">Crie seu acesso para começar a mostrar o que você busca.</p>
+                    </div>
+                    <form class="section-panel p-4" action="/api/cadastro" method="post" data-api><label class="form-label"
+                            for="email">E-mail</label><input class="form-control mb-3" id="email" name="email" type="email"
+                            autocomplete="email" placeholder="voce@email.com" maxlength="254" required><label class="form-label"
+                            for="senha">Senha</label><input class="form-control mb-1" id="senha" name="senha" type="password"
+                            autocomplete="new-password" minlength="8" maxlength="128" required>
+                        <div class="form-text mb-4">Use pelo menos 8 caracteres.</div><button
+                            class="btn btn-primary w-100" type="submit">Continuar para escolher seu caminho <i
+                                class="bi bi-arrow-right ms-2"></i></button>
+                    </form>
+                    <p class="text-center text-muted mt-4">Já tem uma conta? <a href="login.html">Entrar</a></p>
+                </div>
+            </div>
+        </div>
+    </main>
+<script src="/js/app.js" defer></script>
+</body>
+
+</html>

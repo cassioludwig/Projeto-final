@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Urbanist:wght@600;700;800&display=swap');
+
+:root {
+    --navy: #0B1F3A;
+    --blue: #164E8C;
+    --accent: #2563EB;
+    --soft-blue: #DBEAFE;
+    --canvas: #F8FAFC;
+    --paper: #FFFDF8;
+    --ink: #0F172A;
+    --muted: #64748B;
+    --line: #E2E8F0;
+    --success: #10B981;
+    --danger: #EF4444;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'DM Sans', sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+.brand {
+    font-family: 'Urbanist', sans-serif;
+    letter-spacing: -.02em;
+}
+
+a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.form-control,
+.form-select {
+    border-color: var(--line);
+    border-radius: .35rem;
+    padding: .78rem 1rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 .2rem rgba(37, 99, 235, .14);
+}
+
+:focus-visible {
+    outline: 3px solid rgba(37, 99, 235, .35);
+    outline-offset: 3px;
+}
+
+.form-control.is-invalid,
+.form-select.is-invalid {
+    border-color: var(--danger);
+}
+
+.btn:active {
+    transform: translateY(1px);
+}
+
+.text-muted {
+    color: var(--muted) !important;
+}
+
+.bg-soft {
+    background: var(--soft-blue);
+}
+
+.text-navy {
+    color: var(--navy);
+}
+
+.min-vh-80 {
+    min-height: 80vh;
+}
